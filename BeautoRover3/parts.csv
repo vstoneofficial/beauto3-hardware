@@ -1,0 +1,14 @@
+﻿ファイル,部品名,種類,全体での数,大きさ (mm),体積 (mm3)
+VS-WRC082.stp,VS-WRC082,組み立て品,2,21.0 x 20.0 x 13.5,832.9
+wheel_asm_l.stp,wheel_asm_l,組み立て品,1,63.3 x 89.1 x 67.7,52256.6
+wheel_asm_r.stp,wheel_asm_r,組み立て品,1,63.2 x 89.1 x 67.7,52256.6
+TT_motor.stp,TT_motor,部品,2,37.3 x 70.0 x 22.4,24225.5
+VS-WRC081.stp,VS-WRC081,部品,1,38.0 x 51.0 x 10.1,5484.3
+battery_box.stp,battery_box,部品,1,69.4 x 59.9 x 34.8,10245.2
+battery_mount.stp,battery_mount,部品,1,68.1 x 62.3 x 21.7,13696.5
+circuit_mount.stp,circuit_mount,部品,1,36.0 x 51.0 x 10.4,2044.0
+main_frame.stp,main_frame,部品,1,124.0 x 150.0 x 4.0,35624.0
+motor_mount_l.stp,motor_mount_l,部品,1,36.7 x 43.9 x 28.0,10273.0
+motor_mount_r.stp,motor_mount_r,部品,1,36.7 x 43.9 x 28.0,10273.0
+stand.stp,stand,部品,2,46.0 x 16.0 x 49.3,5774.6
+wheel.stp,wheel,部品,2,30.0 x 70.2 x 67.7,17758.1
